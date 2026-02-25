@@ -65,6 +65,7 @@
     </ItemGroup>
   </Target>
   <ItemGroup>
+    <PackageReference Include="System.Collections.Immutable" />
     <None
       Include="LayeredCraft.SourceGeneratorTools.Generator.props"
       Pack="true"
